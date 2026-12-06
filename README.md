@@ -566,3 +566,7 @@ Trabzon, Türkiye
 
 </div>
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
