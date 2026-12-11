@@ -532,8 +532,6 @@ tests/test_wind_estimator.py::test_wind_estimator_reset PASSED           [100%]
 ============================ 266 passed =============================
 ```
 
-```
-
 ---
 
 ## 👨‍💻 GELİŞTİRİCİ PROFİLİ VE VİZYON
