@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-uluslararasi-iha-gokhan`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -370,9 +374,9 @@ stateDiagram-v2
 
 ```bash
 
-git clone https://github.com/bahattinyunus/teknofest_uluslararasi_iha.git
+git clone https://github.com/bahattinyunus/teknofest-uluslararasi-iha-gokhan.git
 
-cd teknofest_uluslararasi_iha
+cd teknofest-uluslararasi-iha-gokhan
 
 ```
 
