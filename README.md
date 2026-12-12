@@ -10,7 +10,7 @@
 
 ![Teknofest 2026 UAV Banner](assets/banner.png)
 
-# 🛸 UAV-ARCHITECT-GLOBAL: ELİT OTONOM KOMUTA VE MİSYON MERKEZİ
+# 🛸 GÖK MİMAR GLOBAL: ELİT OTONOM KOMUTA VE MİSYON MERKEZİ
 
 ### *TEKNOFEST 2026 Uluslararası İHA Yarışması Stratejik ve Otonom Sistemler Mimarisi*
 
@@ -44,7 +44,7 @@
 
 ## 🌟 PROJE VİZYONU VE MİMARİ FELSEFE
 
-**UAV-Architect-Global**, sıradan bir uçuş kontrol yazılımından çok daha fazlasıdır; 2026 TEKNOFEST Uluslararası İHA Yarışması'nın zorlu ve dinamik isterleri için sıfırdan tasarlanmış **Yüksek Performanslı, Uçta Hesaplamalı (Edge AI) ve Stratejik bir Komuta Ekosistemidir**.
+**GÖK MİMAR GLOBAL**, sıradan bir uçuş kontrol yazılımından çok daha fazlasıdır; 2026 TEKNOFEST Uluslararası İHA Yarışması'nın zorlu ve dinamik isterleri için sıfırdan tasarlanmış **Yüksek Performanslı, Uçta Hesaplamalı (Edge AI) ve Stratejik bir Komuta Ekosistemidir**.
 
 Sistem, hava aracını yalnızca motorlardan ibaret bir drone olarak değil; gökyüzünde gerçek zamanlı görüntü işleyen, rüzgar ve sürtünme fiziğini Runge-Kutta 4 (RK4) ile milimetrik modelleyen, hedefe kilitlenen ve otonom yük bırakan **"Uçan Bir Süper Bilgisayar" (Flying Edge Supercomputer)** olarak konumlandırır.
 
